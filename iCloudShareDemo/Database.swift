@@ -1,18 +1,41 @@
 import Foundation
 import SQLiteData
 
+// Ref: https://swiftpackageindex.com/groue/GRDB.swift/v7.12.0/documentation/grdb/databasesharing
 func bootstrapDatabase() throws -> any DatabaseWriter {
   var config = Configuration()
+  config.busyMode = .timeout(5.0) // Prevent SQLITE_BUSY when multiple processes write.
 
-  #if DEBUG
   config.prepareDatabase { db in
-    db.trace {
-      print($0.expandedDescription)
-    }
+    try db.execute(sql: "PRAGMA journal_mode = WAL") // Keep -wal and -shm files persistent so read-only processes don't fail.
+
+    #if DEBUG
+    db.trace { print($0.expandedDescription) }
+    #endif
   }
+
+  #if os(iOS)
+  let containerID = "group.com.tiendq.iCloudShareDemo"
+  #else
+  // Xcode 26 does not require Team ID prefix with profile-based app groups similar to iOS.
+  let containerID = "group.com.tiendq.iCloudShareDemoMac"
   #endif
 
-  let database = try defaultDatabase(configuration: config)
+  guard let containerURL = FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: containerID) else {
+    fatalError("Group container could not be resolved.")
+  }
+
+  let applicationSupportURL = containerURL.appending(path: "Library/Application Support")
+
+  #if os(iOS)
+  // Application Support does not exist on iOS, need to create manually to keep database file path consistent between platforms.
+  try! FileManager.default.createDirectory(at: applicationSupportURL, withIntermediateDirectories: true)
+  #endif
+
+  let databaseURL = applicationSupportURL.appending(path: "Demo.sqlite")
+
+  // Path must be exactly same system file structure, not encoded.
+  let database = try defaultDatabase(path: databaseURL.path(percentEncoded: false), configuration: config) // Concurrent multi-process reads/writes
   print("Connected to database \(database.path)")
 
   var migrator = DatabaseMigrator()

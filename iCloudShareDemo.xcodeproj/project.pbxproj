@@ -9,11 +9,63 @@
 /* Begin PBXBuildFile section */
 		9413BCCC30BD7BCC006BA748 /* SQLiteData in Frameworks */ = {isa = PBXBuildFile; productRef = 9413BCCB30BD7BCC006BA748 /* SQLiteData */; };
 		9413BCCF30BD7BF8006BA748 /* SQLiteData in Frameworks */ = {isa = PBXBuildFile; productRef = 9413BCCE30BD7BF8006BA748 /* SQLiteData */; };
+		9448930C30BE852200827EDE /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9448930B30BE852200827EDE /* WidgetKit.framework */; };
+		9448930E30BE852200827EDE /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9448930D30BE852200827EDE /* SwiftUI.framework */; };
+		9448931F30BE852300827EDE /* iOSDemoWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9448930A30BE852200827EDE /* iOSDemoWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		9448932B30BE85CE00827EDE /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9448930B30BE852200827EDE /* WidgetKit.framework */; };
+		9448932C30BE85CE00827EDE /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9448930D30BE852200827EDE /* SwiftUI.framework */; };
+		9448933B30BE85CF00827EDE /* macOSDemoWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9448932A30BE85CE00827EDE /* macOSDemoWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		9489663630BFF3E9007232AB /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 9489663530BFF3E9007232AB /* README.md */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9448931D30BE852300827EDE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9413BC9830BD6FAF006BA748 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9448930930BE852200827EDE;
+			remoteInfo = iOSDemoWidgetExtension;
+		};
+		9448933930BE85CF00827EDE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9413BC9830BD6FAF006BA748 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9448932930BE85CE00827EDE;
+			remoteInfo = macOSDemoWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9448932430BE852300827EDE /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = PlugIns;
+			files = (
+				9448931F30BE852300827EDE /* iOSDemoWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+		9448934030BE85CF00827EDE /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = PlugIns;
+			files = (
+				9448933B30BE85CF00827EDE /* macOSDemoWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		9413BCA030BD6FAF006BA748 /* iCloudShareDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iCloudShareDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9413BCB430BD71B2006BA748 /* iCloudShareDemoMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iCloudShareDemoMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9448930A30BE852200827EDE /* iOSDemoWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = iOSDemoWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		9448930B30BE852200827EDE /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		9448930D30BE852200827EDE /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		9448932530BE857A00827EDE /* iOSDemoWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = iOSDemoWidgetExtension.entitlements; sourceTree = "<group>"; };
+		9448932A30BE85CE00827EDE /* macOSDemoWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = macOSDemoWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		9448934130BE85DD00827EDE /* macOSDemoWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = macOSDemoWidgetExtension.entitlements; sourceTree = "<group>"; };
+		9489663530BFF3E9007232AB /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -33,6 +85,27 @@
 			);
 			target = 9413BCB330BD71B2006BA748 /* iCloudShareDemoMac */;
 		};
+		9448932330BE852300827EDE /* Exceptions for "iOSDemoWidget" folder in "iOSDemoWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 9448930930BE852200827EDE /* iOSDemoWidgetExtension */;
+		};
+		9448933F30BE85CF00827EDE /* Exceptions for "macOSDemoWidget" folder in "macOSDemoWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 9448932930BE85CE00827EDE /* macOSDemoWidgetExtension */;
+		};
+		94E29B6A30BFC9E900F15116 /* Exceptions for "iCloudShareDemoMac" folder in "iCloudShareDemoMac" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 9413BCB330BD71B2006BA748 /* iCloudShareDemoMac */;
+		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -47,7 +120,26 @@
 		};
 		9413BCB530BD71B2006BA748 /* iCloudShareDemoMac */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				94E29B6A30BFC9E900F15116 /* Exceptions for "iCloudShareDemoMac" folder in "iCloudShareDemoMac" target */,
+			);
 			path = iCloudShareDemoMac;
+			sourceTree = "<group>";
+		};
+		9448930F30BE852200827EDE /* iOSDemoWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				9448932330BE852300827EDE /* Exceptions for "iOSDemoWidget" folder in "iOSDemoWidgetExtension" target */,
+			);
+			path = iOSDemoWidget;
+			sourceTree = "<group>";
+		};
+		9448932D30BE85CE00827EDE /* macOSDemoWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				9448933F30BE85CF00827EDE /* Exceptions for "macOSDemoWidget" folder in "macOSDemoWidgetExtension" target */,
+			);
+			path = macOSDemoWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -65,14 +157,33 @@
 				9413BCCF30BD7BF8006BA748 /* SQLiteData in Frameworks */,
 			);
 		};
+		9448930730BE852200827EDE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				9448930E30BE852200827EDE /* SwiftUI.framework in Frameworks */,
+				9448930C30BE852200827EDE /* WidgetKit.framework in Frameworks */,
+			);
+		};
+		9448932730BE85CE00827EDE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				9448932C30BE85CE00827EDE /* SwiftUI.framework in Frameworks */,
+				9448932B30BE85CE00827EDE /* WidgetKit.framework in Frameworks */,
+			);
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		9413BC9730BD6FAF006BA748 = {
 			isa = PBXGroup;
 			children = (
+				9489663530BFF3E9007232AB /* README.md */,
+				9448934130BE85DD00827EDE /* macOSDemoWidgetExtension.entitlements */,
+				9448932530BE857A00827EDE /* iOSDemoWidgetExtension.entitlements */,
 				9413BCA230BD6FAF006BA748 /* iCloudShareDemo */,
 				9413BCB530BD71B2006BA748 /* iCloudShareDemoMac */,
+				9448930F30BE852200827EDE /* iOSDemoWidget */,
+				9448932D30BE85CE00827EDE /* macOSDemoWidget */,
 				9413BCCD30BD7BF8006BA748 /* Frameworks */,
 				9413BCA130BD6FAF006BA748 /* Products */,
 			);
@@ -83,6 +194,8 @@
 			children = (
 				9413BCA030BD6FAF006BA748 /* iCloudShareDemo.app */,
 				9413BCB430BD71B2006BA748 /* iCloudShareDemoMac.app */,
+				9448930A30BE852200827EDE /* iOSDemoWidgetExtension.appex */,
+				9448932A30BE85CE00827EDE /* macOSDemoWidgetExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -90,6 +203,8 @@
 		9413BCCD30BD7BF8006BA748 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				9448930B30BE852200827EDE /* WidgetKit.framework */,
+				9448930D30BE852200827EDE /* SwiftUI.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -104,8 +219,12 @@
 				9413BC9C30BD6FAF006BA748 /* Sources */,
 				9413BC9D30BD6FAF006BA748 /* Frameworks */,
 				9413BC9E30BD6FAF006BA748 /* Resources */,
+				9448932430BE852300827EDE /* Embed Foundation Extensions */,
 			);
 			buildRules = (
+			);
+			dependencies = (
+				9448931E30BE852300827EDE /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				9413BCA230BD6FAF006BA748 /* iCloudShareDemo */,
@@ -125,8 +244,12 @@
 				9413BCB030BD71B2006BA748 /* Sources */,
 				9413BCB130BD71B2006BA748 /* Frameworks */,
 				9413BCB230BD71B2006BA748 /* Resources */,
+				9448934030BE85CF00827EDE /* Embed Foundation Extensions */,
 			);
 			buildRules = (
+			);
+			dependencies = (
+				9448933A30BE85CF00827EDE /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				9413BCB530BD71B2006BA748 /* iCloudShareDemoMac */,
@@ -138,6 +261,42 @@
 			productName = iCloudShareDemoMac;
 			productReference = 9413BCB430BD71B2006BA748 /* iCloudShareDemoMac.app */;
 			productType = "com.apple.product-type.application";
+		};
+		9448930930BE852200827EDE /* iOSDemoWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9448932030BE852300827EDE /* Build configuration list for PBXNativeTarget "iOSDemoWidgetExtension" */;
+			buildPhases = (
+				9448930630BE852200827EDE /* Sources */,
+				9448930730BE852200827EDE /* Frameworks */,
+				9448930830BE852200827EDE /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				9448930F30BE852200827EDE /* iOSDemoWidget */,
+			);
+			name = iOSDemoWidgetExtension;
+			productName = iOSDemoWidgetExtension;
+			productReference = 9448930A30BE852200827EDE /* iOSDemoWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		9448932930BE85CE00827EDE /* macOSDemoWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9448933C30BE85CF00827EDE /* Build configuration list for PBXNativeTarget "macOSDemoWidgetExtension" */;
+			buildPhases = (
+				9448932630BE85CE00827EDE /* Sources */,
+				9448932730BE85CE00827EDE /* Frameworks */,
+				9448932830BE85CE00827EDE /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				9448932D30BE85CE00827EDE /* macOSDemoWidget */,
+			);
+			name = macOSDemoWidgetExtension;
+			productName = macOSDemoWidgetExtension;
+			productReference = 9448932A30BE85CE00827EDE /* macOSDemoWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -153,6 +312,12 @@
 						CreatedOnToolsVersion = 27.0;
 					};
 					9413BCB330BD71B2006BA748 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					9448930930BE852200827EDE = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					9448932930BE85CE00827EDE = {
 						CreatedOnToolsVersion = 27.0;
 					};
 				};
@@ -176,6 +341,8 @@
 			targets = (
 				9413BC9F30BD6FAF006BA748 /* iCloudShareDemo */,
 				9413BCB330BD71B2006BA748 /* iCloudShareDemoMac */,
+				9448930930BE852200827EDE /* iOSDemoWidgetExtension */,
+				9448932930BE85CE00827EDE /* macOSDemoWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -184,9 +351,20 @@
 		9413BC9E30BD6FAF006BA748 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
+				9489663630BFF3E9007232AB /* README.md in Resources */,
 			);
 		};
 		9413BCB230BD71B2006BA748 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		9448930830BE852200827EDE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		9448932830BE85CE00827EDE /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
 			);
@@ -204,7 +382,30 @@
 			files = (
 			);
 		};
+		9448930630BE852200827EDE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		9448932630BE85CE00827EDE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9448931E30BE852300827EDE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9448930930BE852200827EDE /* iOSDemoWidgetExtension */;
+			targetProxy = 9448931D30BE852300827EDE /* PBXContainerItemProxy */;
+		};
+		9448933A30BE85CF00827EDE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9448932930BE85CE00827EDE /* macOSDemoWidgetExtension */;
+			targetProxy = 9448933930BE85CF00827EDE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		9413BCAB30BD6FB0006BA748 /* Debug configuration for PBXProject "iCloudShareDemo" */ = {
@@ -353,8 +554,9 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = sample.tiendq.iCloudShareDemo;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tiendq.iCloudShareDemo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
@@ -394,8 +596,9 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = sample.tiendq.iCloudShareDemo;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tiendq.iCloudShareDemo;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
@@ -427,6 +630,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iCloudShareDemoMac/Info.plist;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -434,7 +638,7 @@
 				);
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = sample.tiendq.iCloudShareDemoMac;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tiendq.iCloudShareDemoMac;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = macosx;
@@ -464,6 +668,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iCloudShareDemoMac/Info.plist;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -471,7 +676,7 @@
 				);
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = sample.tiendq.iCloudShareDemoMac;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tiendq.iCloudShareDemoMac;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = macosx;
@@ -481,6 +686,140 @@
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		9448932130BE852300827EDE /* Debug configuration for PBXNativeTarget "iOSDemoWidgetExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = iOSDemoWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 53QBNW5E7H;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iOSDemoWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = iOSDemoWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tiendq.iCloudShareDemo.iOSDemoWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9448932230BE852300827EDE /* Release configuration for PBXNativeTarget "iOSDemoWidgetExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = iOSDemoWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 53QBNW5E7H;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iOSDemoWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = iOSDemoWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tiendq.iCloudShareDemo.iOSDemoWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9448933D30BE85CF00827EDE /* Debug configuration for PBXNativeTarget "macOSDemoWidgetExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = macOSDemoWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 53QBNW5E7H;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = macOSDemoWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = macOSDemoWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tiendq.iCloudShareDemoMac.macOSDemoWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9448933E30BE85CF00827EDE /* Release configuration for PBXNativeTarget "macOSDemoWidgetExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = macOSDemoWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 53QBNW5E7H;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = macOSDemoWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = macOSDemoWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tiendq.iCloudShareDemoMac.macOSDemoWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
@@ -508,6 +847,22 @@
 			buildConfigurations = (
 				9413BCBF30BD71B3006BA748 /* Debug configuration for PBXNativeTarget "iCloudShareDemoMac" */,
 				9413BCC030BD71B3006BA748 /* Release configuration for PBXNativeTarget "iCloudShareDemoMac" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		9448932030BE852300827EDE /* Build configuration list for PBXNativeTarget "iOSDemoWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9448932130BE852300827EDE /* Debug configuration for PBXNativeTarget "iOSDemoWidgetExtension" */,
+				9448932230BE852300827EDE /* Release configuration for PBXNativeTarget "iOSDemoWidgetExtension" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		9448933C30BE85CF00827EDE /* Build configuration list for PBXNativeTarget "macOSDemoWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9448933D30BE85CF00827EDE /* Debug configuration for PBXNativeTarget "macOSDemoWidgetExtension" */,
+				9448933E30BE85CF00827EDE /* Release configuration for PBXNativeTarget "macOSDemoWidgetExtension" */,
 			);
 			defaultConfigurationName = Release;
 		};
